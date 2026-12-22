@@ -363,7 +363,7 @@ var PROJECTS = [
       pt: "Controle financeiro funcionando para uso pessoal, com saldo do mês e gastos por categoria visíveis de relance. Próximos passos honestos: back-end em Java com Spring Boot, banco de dados e login com senha criptografada, para outras pessoas usarem com os dados de cada uma separados.",
       en: "Finance tracking working for personal use, with monthly balance and spending by category visible at a glance. Honest next steps: a Java with Spring Boot back-end, a database and login with encrypted passwords, so other people can use it with their own data kept separate."
     },
-    github: null
+    github: "https://github.com/vitoriacdev/dindin"
   }
 ];
 
