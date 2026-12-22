@@ -165,8 +165,8 @@ var TRACKS = {
     ],
     filters: [
       { key: "categories", label: { pt: "Tipo de desenvolvimento", en: "Development type" }, options: [
-        { v: "web", pt: "Web Development", en: "Web Development" },
-        { v: "mobile", pt: "Mobile Development", en: "Mobile Development" },
+        { v: "web", pt: "Desenvolvimento Web", en: "Web Development" },
+        { v: "mobile", pt: "Desenvolvimento Mobile", en: "Mobile Development" },
         { v: "front-end", pt: "Front-end", en: "Front-end" },
         { v: "back-end", pt: "Back-end", en: "Back-end" },
         { v: "full-stack", pt: "Full Stack", en: "Full Stack" },
@@ -305,6 +305,63 @@ var PROJECTS = [
     results: {
       pt: "Triagem automática funcionando nos três cenários principais, com o chamado chegando à área certa sem leitura manual prévia. Pendências honestas para as próximas etapas: Connect Cases (registro estruturado do chamado), Contact Lens (análise de sentimento e qualidade) e métricas de atendimento (TMA/AHT e FCR).",
       en: "Automatic triage working across the three main scenarios, with tickets reaching the right area with no manual pre-reading. Honest next steps: Connect Cases (structured ticket records), Contact Lens (sentiment and quality analysis) and support metrics (AHT and FCR)."
+    },
+    github: null
+  },
+  {
+    id: "dindin",
+    track: "software",
+    featured: true,
+    status: "in-progress",
+    categories: ["web", "front-end"],
+    providers: [],
+    services: [],
+    tools: ["git"],
+    technologies: ["javascript"],
+    frameworks: [],
+    techLabels: ["HTML", "CSS", "JavaScript", "localStorage"],
+    title: {
+      pt: "DinDin — Controle Financeiro Pessoal",
+      en: "DinDin — Personal Finance Tracker"
+    },
+    context: { pt: "Projeto pessoal", en: "Personal project" },
+    summary: {
+      pt: "Aplicação web para organizar entradas, gastos e contas a pagar do dia a dia, com painel do mês, categorias coloridas e relatórios — sem planilha confusa e sem perder vencimento.",
+      en: "Web app to organize everyday income, expenses and bills to pay, with a monthly dashboard, color-coded categories and reports — no messy spreadsheet and no missed due dates."
+    },
+    problem: {
+      pt: "Controlar o dinheiro do mês em planilha ou de cabeça é confuso: gastos se perdem, contas vencem sem aviso e fica difícil enxergar para onde o dinheiro foi.",
+      en: "Tracking monthly money in a spreadsheet or from memory is messy: expenses get lost, bills come due unnoticed and it is hard to see where the money went."
+    },
+    objective: {
+      pt: "Criar uma aplicação pessoal, simples e visual, para lançar entradas e gastos, acompanhar contas a pagar e enxergar o saldo do mês — pensada para evoluir e, depois, ser usada por outras pessoas.",
+      en: "Build a simple, visual personal app to record income and expenses, track bills to pay and see the monthly balance — designed to evolve and later be used by other people."
+    },
+    solution: {
+      pt: "Aplicação web em HTML, CSS e JavaScript puro, em tema preto com verde-lima e índice lateral que abre e fecha (Pesquisar, Página inicial, Transações, Contas a pagar, Relatórios e Importações). Na primeira abertura, um questionário pergunta o nome e se a pessoa tem renda fixa; o salário entra no saldo do mês e o topo saúda pelo nome. Cada categoria tem sua cor, aparecendo nos lançamentos e no gráfico de relatórios. Contas pagas viram gasto automaticamente, com busca, filtros, exportação em CSV e backup em arquivo.",
+      en: "Web app in pure HTML, CSS and JavaScript, with a black-and-lime theme and a collapsible side index (Search, Home, Transactions, Bills to pay, Reports and Imports). On first open, a short questionnaire asks your name and whether you have a fixed income; the salary counts toward the monthly balance and the header greets you by name. Each category has its own color, shown on entries and in the reports chart. Paid bills automatically become expenses, with search, filters, CSV export and file backup."
+    },
+    architecture: {
+      pt: "Navegador → interface (HTML/CSS) → lógica em JavaScript (lançamentos, saldo, relatórios) → localStorage (dados salvos no navegador). Sem servidor e sem banco de dados nesta fase.",
+      en: "Browser → interface (HTML/CSS) → JavaScript logic (entries, balance, reports) → localStorage (data saved in the browser). No server and no database in this phase."
+    },
+    archFlow: ["Interface", "JavaScript", "localStorage", "Relatórios"],
+    archFlowEn: ["Interface", "JavaScript", "localStorage", "Reports"],
+    techJustification: [
+      { pt: "<strong>HTML, CSS e JavaScript puro</strong> — base sólida da web, sem framework: ideal para dominar fundamentos e manter o código legível para estudar e evoluir.", en: "<strong>Pure HTML, CSS and JavaScript</strong> — a solid web foundation with no framework: ideal for mastering the fundamentals and keeping the code readable to study and evolve." },
+      { pt: "<strong>localStorage</strong> — persistência simples no navegador para a versão básica, sem custo de servidor; a migração para banco de dados entra na próxima fase.", en: "<strong>localStorage</strong> — simple in-browser persistence for the basic version, with no server cost; database migration comes in the next phase." }
+    ],
+    implementation: {
+      pt: "Versão básica de uso pessoal, com dados salvos no navegador, sem login e sem banco de dados ainda. Interface responsiva com menu lateral recolhível, categorias coloridas, contas a pagar direto na tela e questionário de boas-vindas com renda fixa opcional.",
+      en: "Basic personal-use version, with data saved in the browser, no login and no database yet. Responsive interface with a collapsible side menu, color-coded categories, bills to pay right on screen and a welcome questionnaire with optional fixed income."
+    },
+    tests: {
+      pt: "Fluxos conferidos no navegador: lançar entrada e gasto, marcar conta como paga e ver o saldo atualizar, buscar e filtrar lançamentos, navegar entre meses e exportar CSV/backup.",
+      en: "Flows checked in the browser: adding income and expenses, marking a bill as paid and seeing the balance update, searching and filtering entries, navigating between months and exporting CSV/backup."
+    },
+    results: {
+      pt: "Controle financeiro funcionando para uso pessoal, com saldo do mês e gastos por categoria visíveis de relance. Próximos passos honestos: back-end em Java com Spring Boot, banco de dados e login com senha criptografada, para outras pessoas usarem com os dados de cada uma separados.",
+      en: "Finance tracking working for personal use, with monthly balance and spending by category visible at a glance. Honest next steps: a Java with Spring Boot back-end, a database and login with encrypted passwords, so other people can use it with their own data kept separate."
     },
     github: null
   }
