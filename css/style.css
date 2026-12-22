@@ -280,9 +280,9 @@
   .arch-arrow{color:#D7B4C7;flex:none}
   .project-body{padding:1.35rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
   .project-top{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
-  .status-badge{display:inline-flex;align-items:center;gap:.42rem;font-size:.74rem;font-weight:600;
+  .status-badge{display:inline-flex;align-items:center;gap:.42rem;white-space:nowrap;flex:none;font-size:.74rem;font-weight:600;
     font-family:"JetBrains Mono",monospace;padding:.26rem .7rem;border-radius:999px;border:1px solid var(--border-strong);color:var(--muted)}
-  .status-badge .dot{width:7px;height:7px;border-radius:50%;background:var(--warn)}
+  .status-badge .dot{width:7px;height:7px;flex:none;border-radius:50%;background:var(--warn)}
   .status-badge.done .dot{background:var(--ok)}
   .status-badge.prod .dot{background:var(--ok)}
   .status-badge.arch .dot{background:var(--faint)}
