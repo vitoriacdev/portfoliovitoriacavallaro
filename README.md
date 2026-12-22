@@ -79,19 +79,6 @@ portfolio-vitoria-cavallaro-codigo/
 └── README.md       <- este arquivo
 ```
 
-### Como executar localmente
-
-**Opção 1 — VS Code + Live Server (recomendado):**
-
-1. Abra esta pasta no VS Code.
-2. Instale a extensão "Live Server" se ainda não tiver.
-3. Clique com o botão direito em `index.html` > "Open with Live Server".
-
-**Opção 2 — Terminal:**
-
-1. Abra o terminal dentro desta pasta.
-2. Rode: `python -m http.server 8000`
-3. Abra no navegador: http://localhost:8000
 
 ### Contato
 
@@ -176,24 +163,9 @@ portfolio-vitoria-cavallaro-codigo/
 └── README.md       <- this file
 ```
 
-### Running locally
-
-**Option 1 — VS Code + Live Server (recommended):**
-
-1. Open this folder in VS Code.
-2. Install the "Live Server" extension if you don't have it yet.
-3. Right-click `index.html` > "Open with Live Server".
-
-**Option 2 — Terminal:**
-
-1. Open a terminal inside this folder.
-2. Run: `python -m http.server 8000`
-3. Open in your browser: http://localhost:8000
 
 ### Contact
 
 - **Email:** contatovitoriacavallaro@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/vitoriacdev
 - **GitHub:** https://github.com/vitoriacdev
-#   p o r t f o l i o v i t o r i a c a v a l l a r o  
- 
